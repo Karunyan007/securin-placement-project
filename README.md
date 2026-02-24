@@ -88,30 +88,6 @@ Filters are backend‑driven and can be combined. Pagination continues to work c
 
 ---
 
-## 📁 Project Structure
-
-```
-securin/
-│
-├── backend/
-│   ├── main.py            # FastAPI application
-│   ├── models.py         # Database models
-│   ├── load_data.py      # Script to load JSON data into DB
-│   ├── recipes.db        # SQLite database
-│   └── venv/             # Virtual environment
-│
-└── cve-frontend/
-    ├── src/
-    │   ├── App.js        # Main React component
-    │   ├── App.css       # Global styling
-    │   ├── services/
-    │   │   └── api.js    # API service layer
-    │   └── index.js
-    └── package.json
-```
-
----
-
 ## 🚀 How to Run the Project
 
 ### 1️⃣ Backend Setup
